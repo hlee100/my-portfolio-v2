@@ -6,236 +6,465 @@
     <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="navbar.css">
     <link rel="stylesheet" href="modal-image.css">
     <link rel="stylesheet" href="media-queries.css">
-    <script src="dynamic-cert-preview.js"></script>
-    <script src="scroll.js"></script>
-    <script src="click-scroll.js"></script>
-    <script src="console-message.js"></script>
+    <script src="dynamic-cert-preview.js" defer></script>
+    <script src="scroll.js" defer></script>
+    <script src="click-scroll.js" defer></script>
+    <script src="console-message.js" defer></script>
+    <script src="navbar.js" defer></script>
     <script async src="https://kit.fontawesome.com/b25a2744d8.js" crossorigin="anonymous"></script>
     <title>Henry Lee</title>
 </head>
 <body>
     <!-- Navbar Trigger -->
-    <div class="menu-container" onclick="toggleMenu()">
+    <button type="button" class="menu-container" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navBox">
         <div class="hamburger-menu" id="hamburgerMenu">
-            <div class="line top"></div>
-            <div class="line middle"></div>
-            <div class="line bottom"></div>
+            <span class="line top"></span>
+            <span class="line middle"></span>
+            <span class="line bottom"></span>
         </div>
-    </div>
+    </button>
 
-    <!-- Navbar Content -->
+    <!-- Navbar Drawer -->
     <div class="nav-box" id="navBox">
         <ul>
+            <li><a href="#page-one">Home</a></li>
+            <li><a href="#page-two">About Me</a></li>
+            <li><a href="#page-three">Portfolio Demonstration</a></li>
+            <li><a href="#page-four">Certificates</a></li>
             <li><a href="#page-five">My Work</a></li>
-            <li><a href="#page-four">My Certificates</a></li>
-            <li><a href="my-resume/my-resume.pdf" target="_blank">My Résumé</a></li>
+            <li><a href="#page-six">Socials &amp; Contact</a></li>
+            <li><a href="my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer">My Résumé</a></li>
         </ul>
         <div class="contact-info-menu">
-            <p>SAY HELLO</p>
-            <p><a href="mailto: henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
+            <p class="menu-eyebrow">Say Hello</p>
+            <p><a href="mailto:henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
 
             <div class="social-links">
-                <a href="https://github.com/hlee100" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-                <a href="https://www.instagram.com/henrym.lee/" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
-                <a href="https://twitter.com/Hypers100" target="_blank"><i class="fa-brands fa-twitter fa-xl"></i></a>
-                <a href="https://www.linkedin.com/in/hlee100/" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+                <a href="https://github.com/hlee100" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+                <a href="https://www.instagram.com/henrym.lee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://twitter.com/Hypers100" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                <a href="https://www.linkedin.com/in/hlee100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
             </div>
         </div>
     </div>
 
-    <nav>
+    <!-- Side Section Progress Nav -->
+    <nav class="section-nav" aria-label="Page sections">
         <ul>
-            <li><a href="#page-one"><button></button></a></li>
-            <li><a href="#page-two"><button></button></a></li>
-            <li><a href="#page-three"><button></button></a></li>
-            <li><a href="#page-four"><button></button></a></li>
-            <li><a href="#page-five"><button></button></a></li>
-            <li><a href="#page-six"><button></button></a></li>
+            <li><a href="#page-one" aria-label="Home"><span class="nav-label">Home</span><span class="nav-dot"></span></a></li>
+            <li><a href="#page-two" aria-label="About Me"><span class="nav-label">About</span><span class="nav-dot"></span></a></li>
+            <li><a href="#page-three" aria-label="Portfolio Demonstration"><span class="nav-label">Portfolio</span><span class="nav-dot"></span></a></li>
+            <li><a href="#page-four" aria-label="Certificates"><span class="nav-label">Certificates</span><span class="nav-dot"></span></a></li>
+            <li><a href="#page-five" aria-label="My Work"><span class="nav-label">My Work</span><span class="nav-dot"></span></a></li>
+            <li><a href="#page-six" aria-label="Socials"><span class="nav-label">Socials</span><span class="nav-dot"></span></a></li>
         </ul>
     </nav>
 
-    <div class="container">
-        <section class="one" id="page-one">
-            <h1>Henry Lee</h1>
-        </section>
-        <section class="two" id="page-two">
-            <h1>About Me</h1>
-            <p>
-                Back in 2021, I decided that I wanted to pursue my passion for computers so I applied to a tech school called Vinal Technical High School. Little did I know, it would be the best 4 years here. What I learned while still here was so much more than I could ever imagine. I took the trade of Information Technology or for short I.T. and started learning the fundamentals of computers, but also during that time, my teacher introduced me to web development, and that's where my journey began down a rabbit hole of coding. Fast-forward to my Senior year where I currently am, I mainly focus on getting certificates to improve my resume, and also working on many projects involving a variety of programming languages from front-end to back-end. During this time I've had the great opportunity to work at my current company Jarvis Products Corporation.
-                <br>
-                <br> 
-                My main focus these days is to learn and pick up as many skills as I can so I can improve on what I already have now while also preparing for college. I plan on going to CCSU and majoring in Computer Science and hopefully landing a position as a Software Engineer after graduation.
-                <br>
-                <br> 
-                Outside of my coding life, I like to create and design images. During my free time, I use Adobe Photoshop & Illustrator to design and create my images. I also love listening to music and am always frequently exploring many genres and hopefully, one day producing my own music for the world. On the side, I take part in community service at my local church and love helping the younger ones and guiding them as they grow up.
-            </p>
-        </section>
-        <section class="three" id="page-three">
-            <h1>Portfolio Demonstration</h1>
-
-            <div class="portev-gallery">
-                <div class="portev-images-row">
-                    <div class="portev-image">
-                        <a href="network-and-infrastructure-services\network-and-infrastructure-services.html" class="portev-image">
-                            <img src="images\network-and-infrastructure-services.jpg" alt="network-and-infrastructure-services" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="portev-image">
-                        <a href="computer-science\computer-science.html" class="portev-image">
-                            <img src="images\computer-science.jpg" alt="computer-science" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="portev-image">
-                        <a href="audio-visual-technologies\audio-visual-technologies.html" class="portev-image">
-                            <img src="images\audio-visual-technologies.jpg" alt="audio-visual-technologies" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="portev-images-row">
-                    <div class="portev-image">
-                        <a href="electronics-engineering-and-fabrication\electronics-engineering-and-fabrication.html" class="portev-image">
-                            <img src="images\electronics-engineering-and-fabrication.jpg" alt="electronics-engineering-and-fabrication" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="portev-image">
-                        <a href="senior-project/senior-project.html" class="portev-image">
-                            <img src="images/senior-project.jpg" alt="certifications" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="portev-image">
-                        <a href="#page-five" class="portev-image">
-                            <img src="images\personal-projects.jpg" alt="personal-projects" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="portev-images-row">
-                    <div class="portev-image">
-                        <a href="#page-four" class="portev-image">
-                            <img src="images\certifications.jpg" alt="certifications" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
+    <main class="container">
+        <!-- Hero -->
+        <section class="one hero-section" id="page-one">
+            <div class="hero-content">
+                <span class="eyebrow-pill">Information Technology &amp; Software Development</span>
+                <h1>Henry Lee</h1>
+                <p class="hero-subtitle">
+                    Vinal Technical High School I.T. Senior &middot; Jarvis Products Corporation &middot; Future CCSU Computer Science Student
+                </p>
+                <div class="hero-actions">
+                    <a href="#page-three" class="btn btn-primary">Explore Portfolio</a>
+                    <a href="#page-five" class="btn btn-secondary">View My Work</a>
+                    <a href="my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">My Résumé</a>
                 </div>
             </div>
+            <a href="#page-two" class="scroll-cue" aria-label="Scroll to About Me">
+                <span>Scroll to explore</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
         </section>
 
-        <section class="four" id="page-four">
-            <h1>Certificates</h1>
-            
-            <div class="cert-gallery">
-                <div class="cert-images-row">
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/pc-pro-cert.jpg" alt="pc-pro-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/it-fundamentals-pro-cert.jpg" alt="it-fundamentals-pro-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/microsoft-office-specialist-cert.jpg" alt="microsoft-office-specialist-cert" loading="lazy">
-                    </div>
-                </div>
-                <div class="cert-images-row">
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/learn-html-cert.jpg" alt="learn-html-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/learn-css-cert.jpg" alt="learn-css-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/adobe-ps-cert.jpg" alt="adobe-ps-cert" loading="lazy">
-                    </div>
-                </div>
-                <div class="cert-images-row">
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/adobe-ai-cert.jpg" alt="adobe-ai-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/coursea-google-it-automation-with-python-cert.jpg" alt="adobe-ai-cert" loading="lazy">
-                    </div>
-                    <div class="cert-image" data-modal-trigger>
-                        <img src="images/coursea-google-project-mangement.jpg" alt="adobe-ai-cert" loading="lazy">
-                    </div>
-                </div>
-            </div>
+        <!-- About Me -->
+        <section class="two about-section" id="page-two">
+            <div class="section-inner">
+                <header class="section-header">
+                    <span class="section-eyebrow">Background</span>
+                    <h2>About Me</h2>
+                </header>
 
-            <div id="modal" class="modal">
-                <img id="modal-img" src="" alt="">
-            </div>
-        </section>
-        <section class="five" id="page-five">
-            <h1>My Work</h1>
-            <div class="web-gallery">
-                <div class="web-images-row">
-                    <div class="web-image">
-                        <a href="3d-navbar/3d-navbar.html" target="_blank" class="web-image">
-                            <img src="images/3d-navbar.jpg" alt="3d-navbar" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
+                <div class="about-layout">
+                    <div class="glass-card about-bio">
+                        <p>
+                            Back in 2021, I decided that I wanted to pursue my passion for computers so I applied to a tech school called Vinal Technical High School. Little did I know, it would be the best 4 years here. What I learned while still here was so much more than I could ever imagine. I took the trade of Information Technology (I.T.) and started learning the fundamentals of computers, and during that time my teacher introduced me to web development—starting my journey down a rabbit hole of coding. Fast-forward to my Senior year, I focus on earning industry certificates to strengthen my résumé and building projects across a variety of languages from front-end to back-end, while gaining real-world experience working at Jarvis Products Corporation.
+                        </p>
+                        <p>
+                            My main focus these days is to learn and pick up as many skills as I can to build on what I already know while preparing for college. I plan on attending CCSU to major in Computer Science and launch a career as a Software Engineer after graduation.
+                        </p>
+                        <p>
+                            Outside of coding, I enjoy designing graphics using Adobe Photoshop and Illustrator. I also love listening to music across many genres—and hopefully one day producing my own music for the world. On the side, I take part in community service at my local church, helping and mentoring younger kids as they grow up.
+                        </p>
                     </div>
-                    <div class="web-image">
-                        <a href="color-changer/color-changer.html" target="_blank" class="web-image">
-                            <img src="images/color-changer.jpg" alt="color-changer" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="web-image">
-                        <a href="login-form/login-form.html" target="_blank" class="web-image">
-                            <img src="images/login-form.jpg" alt="login-form" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="web-images-row">
-                    <div class="web-image">
-                        <a href="https://theivorytonstudio.com/" target="_blank" class="web-image">
-                            <img src="images/theivorytonstudio.jpg" alt="theivorytonstudio" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
-                    </div>
-                    <div class="web-image">
-                        <a href="https://cthomeexplorer.com/" target="_blank" class="web-image">
-                            <img src="images/cthomeexplorer.jpg" alt="cthomeexplorer" loading="lazy">
-                            <span class="overlay">Click to redirect</span>
-                        </a>
+
+                    <div class="about-highlights">
+                        <div class="glass-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h3>Education</h3>
+                                <p>Vinal Technical High School (I.T. Trade) &rarr; CCSU Computer Science</p>
+                            </div>
+                        </div>
+                        <div class="glass-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <h3>Experience</h3>
+                                <p>Working in I.T. at Jarvis Products Corporation</p>
+                            </div>
+                        </div>
+                        <div class="glass-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-layer-group"></i></div>
+                            <div>
+                                <h3>Core Focus</h3>
+                                <p>Front-End &amp; Back-End Development, Python, Systems &amp; Networking</p>
+                            </div>
+                        </div>
+                        <div class="glass-card highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-palette"></i></div>
+                            <div>
+                                <h3>Creative &amp; Community</h3>
+                                <p>Photoshop, Illustrator, Music &amp; Local Church Youth Mentoring</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="six" id="page-six">
-            <h1>Socials</h1>
-            <div class="contact-info">
-                <a href="mailto: henrylee1606@gmail.com">henrylee1606@gmail.com</a>
-                <a href="my-resume/my-resume.pdf">My Résumé</a>
-                <a href="my-resume/my-cover-letter.pdf">My Cover Letter</a>
-                <a href="my-resume/follow-up-letter.pdf">My Follow Up Letter</a>
-            </div>
-            
-            <hr>
 
-            <div class="copyright-socials">
-                <p>© Henry Lee 2024</p>
-            
-                <footer class="socials">
-                    <a href="https://github.com/hlee100" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-                    <a href="https://www.instagram.com/henrym.lee/" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
-                    <a href="https://twitter.com/Hypers100" target="_blank"><i class="fa-brands fa-twitter fa-xl"></i></a>
-                    <a href="https://www.linkedin.com/in/hlee100/" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+        <!-- Portfolio Demonstration -->
+        <section class="three portfolio-section" id="page-three">
+            <div class="section-inner">
+                <header class="section-header">
+                    <span class="section-eyebrow">Vinal Technical High School</span>
+                    <h2>Portfolio Demonstration</h2>
+                    <p class="section-lead">Explore technical coursework, lab demonstrations, and capstone work organized by discipline.</p>
+                </header>
+
+                <div class="portfolio-grid">
+                    <a href="network-and-infrastructure-services/network-and-infrastructure-services.html" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-network-wired"></i></span>
+                            <span class="card-badge">Hardware &amp; IT</span>
+                        </div>
+                        <h3>Network &amp; Infrastructure Services</h3>
+                        <p>PC hardware teardowns, OS imaging, Windows Server administration, virtualization, and network security.</p>
+                        <span class="card-cta">Explore Gallery <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="computer-science/computer-science.html" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-code"></i></span>
+                            <span class="card-badge">Software</span>
+                        </div>
+                        <h3>Computer Science</h3>
+                        <p>Python Tkinter GUIs, multi-language CLI scripts, front-end/back-end web design, and object tracking AI.</p>
+                        <span class="card-cta">Explore Gallery <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="audio-visual-technologies/audio-visual-technologies.html" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                            <span class="card-badge">Design &amp; 3D</span>
+                        </div>
+                        <h3>Audio Visual Technologies</h3>
+                        <p>Raster and vector graphics in Photoshop and Illustrator, digital illustration, and Blender 3D modeling.</p>
+                        <span class="card-cta">Explore Gallery <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="electronics-engineering-and-fabrication/electronics-engineering-and-fabrication.html" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-microchip"></i></span>
+                            <span class="card-badge">Engineering</span>
+                        </div>
+                        <h3>Electronics Engineering &amp; Fabrication</h3>
+                        <p>Foundational electronics engineering, hardware fabrication, and lab documentation.</p>
+                        <span class="card-cta">View Section <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="senior-project/senior-project.html" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-eye"></i></span>
+                            <span class="card-badge">Capstone</span>
+                        </div>
+                        <h3>Senior Project</h3>
+                        <p>Custom AI object detection model identifying cars and semi-trucks in live video and webcam feeds.</p>
+                        <span class="card-cta">View Project <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="#page-five" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                            <span class="card-badge">5 Projects</span>
+                        </div>
+                        <h3>Personal Projects</h3>
+                        <p>Interactive front-end experiments, UI components, and deployed websites built for real clients.</p>
+                        <span class="card-cta">Jump to Section <i class="fa-solid fa-arrow-down"></i></span>
+                    </a>
+
+                    <a href="#page-four" class="glass-card portfolio-card">
+                        <div class="portfolio-card-top">
+                            <span class="card-icon"><i class="fa-solid fa-award"></i></span>
+                            <span class="card-badge">9 Earned</span>
+                        </div>
+                        <h3>Certifications</h3>
+                        <p>Verified credentials across TestOut, Microsoft 365, Codecademy, Adobe, and Google Career Certificates.</p>
+                        <span class="card-cta">Jump to Section <i class="fa-solid fa-arrow-down"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates -->
+        <section class="four certs-section" id="page-four">
+            <div class="section-inner">
+                <header class="section-header">
+                    <span class="section-eyebrow">Credentials</span>
+                    <h2>Certificates</h2>
+                    <p class="section-lead">Click any certificate to open a full-resolution preview.</p>
+                </header>
+
+                <div class="cert-grid">
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="TestOut PC Pro Certification (April 2023)">
+                        <div class="cert-thumb">
+                            <img src="images/pc-pro-cert.jpg" alt="TestOut PC Pro Certification" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>PC Pro Certification</h3>
+                            <span>TestOut &middot; Apr 2023</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="TestOut IT Fundamentals Pro Certification (May 2022)">
+                        <div class="cert-thumb">
+                            <img src="images/it-fundamentals-pro-cert.jpg" alt="TestOut IT Fundamentals Pro Certification" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>IT Fundamentals Pro</h3>
+                            <span>TestOut &middot; May 2022</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Microsoft Office Specialist – Associate (October 2023)">
+                        <div class="cert-thumb">
+                            <img src="images/microsoft-office-specialist-cert.jpg" alt="Microsoft Office Specialist Associate Certification" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Microsoft Office Specialist</h3>
+                            <span>Microsoft 365 Apps &middot; Oct 2023</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Codecademy – Learn HTML Course (January 2024)">
+                        <div class="cert-thumb">
+                            <img src="images/learn-html-cert.jpg" alt="Codecademy Learn HTML Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Learn HTML Course</h3>
+                            <span>Codecademy &middot; Jan 2024</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Codecademy – Learn CSS Course (April 2022)">
+                        <div class="cert-thumb">
+                            <img src="images/learn-css-cert.jpg" alt="Codecademy Learn CSS Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Learn CSS Course</h3>
+                            <span>Codecademy &middot; Apr 2022</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Adobe Certified Professional – Visual Design Using Photoshop (April 2023)">
+                        <div class="cert-thumb">
+                            <img src="images/adobe-ps-cert.jpg" alt="Adobe Certified Professional Photoshop Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Visual Design Using Photoshop</h3>
+                            <span>Adobe Certified Professional &middot; Apr 2023</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Adobe Certified Professional – Graphic Design &amp; Illustration Using Illustrator (May 2023)">
+                        <div class="cert-thumb">
+                            <img src="images/adobe-ai-cert.jpg" alt="Adobe Certified Professional Illustrator Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Graphic Design Using Illustrator</h3>
+                            <span>Adobe Certified Professional &middot; May 2023</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Google – Automating Real-World Tasks with Python (March 2025)">
+                        <div class="cert-thumb">
+                            <img src="images/coursea-google-it-automation-with-python-cert.jpg" alt="Google Automating Real-World Tasks with Python Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Automating Tasks with Python</h3>
+                            <span>Google / Coursera &middot; Mar 2025</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="glass-card cert-card" data-modal-trigger data-caption="Google Project Management Professional Certificate (February 2025)">
+                        <div class="cert-thumb">
+                            <img src="images/coursea-google-project-mangement.jpg" alt="Google Project Management Certificate" loading="lazy">
+                            <span class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                        </div>
+                        <div class="cert-meta">
+                            <h3>Google Project Management</h3>
+                            <span>Google / Coursera &middot; Feb 2025</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Work -->
+        <section class="five work-section" id="page-five">
+            <div class="section-inner">
+                <header class="section-header">
+                    <span class="section-eyebrow">Projects &amp; Client Sites</span>
+                    <h2>My Work</h2>
+                    <p class="section-lead">Interactive UI studies and production websites built from the ground up.</p>
+                </header>
+
+                <div class="work-grid">
+                    <a href="3d-navbar/3d-navbar.html" target="_blank" rel="noopener noreferrer" class="glass-card work-card">
+                        <div class="work-thumb">
+                            <img src="images/3d-navbar.jpg" alt="3D Isometric Navbar preview" loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <span class="card-badge">CSS 3D Study</span>
+                            <h3>3D Isometric Navbar</h3>
+                            <p>Skewed isometric CSS navigation stack with layered depth and icon hover transitions.</p>
+                            <span class="card-cta">Launch Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="color-changer/color-changer.html" target="_blank" rel="noopener noreferrer" class="glass-card work-card">
+                        <div class="work-thumb">
+                            <img src="images/color-changer.jpg" alt="Color Changer app preview" loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <span class="card-badge">JavaScript</span>
+                            <h3>Color Flipper</h3>
+                            <p>Lightweight interactive background color generator built with vanilla JavaScript.</p>
+                            <span class="card-cta">Launch Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="login-form/login-form.html" target="_blank" rel="noopener noreferrer" class="glass-card work-card">
+                        <div class="work-thumb">
+                            <img src="images/login-form.jpg" alt="Login Form UI preview" loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <span class="card-badge">UI Component</span>
+                            <h3>Floating Label Login Form</h3>
+                            <p>Dark-themed authentication card featuring animated floating input labels.</p>
+                            <span class="card-cta">Launch Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="https://theivorytonstudio.com/" target="_blank" rel="noopener noreferrer" class="glass-card work-card">
+                        <div class="work-thumb">
+                            <img src="images/theivorytonstudio.jpg" alt="The Ivoryton Studio website preview" loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <span class="card-badge">Live Client Site</span>
+                            <h3>The Ivoryton Studio</h3>
+                            <p>Responsive photography gallery and portfolio site for The Ivoryton Studio.</p>
+                            <span class="card-cta">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="https://cthomeexplorer.com/" target="_blank" rel="noopener noreferrer" class="glass-card work-card">
+                        <div class="work-thumb">
+                            <img src="images/cthomeexplorer.jpg" alt="CT Home Explorer website preview" loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <span class="card-badge">Live Client Site</span>
+                            <h3>CT Home Explorer</h3>
+                            <p>Real estate showcase website designed for Connecticut home buyers and sellers.</p>
+                            <span class="card-cta">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Socials & Contact -->
+        <section class="six contact-section" id="page-six">
+            <div class="section-inner">
+                <header class="section-header">
+                    <span class="section-eyebrow">Get In Touch</span>
+                    <h2>Socials &amp; Documents</h2>
+                    <p class="section-lead">Feel free to reach out by email, inspect my documents, or connect online.</p>
+                </header>
+
+                <div class="glass-card contact-card">
+                    <a href="mailto:henrylee1606@gmail.com" class="contact-email">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>henrylee1606@gmail.com</span>
+                    </a>
+
+                    <div class="doc-links">
+                        <a href="my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>My Résumé</span>
+                        </a>
+                        <a href="my-resume/my-cover-letter.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>My Cover Letter</span>
+                        </a>
+                        <a href="my-resume/follow-up-letter.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>My Follow Up Letter</span>
+                        </a>
+                    </div>
+                </div>
+
+                <hr class="footer-divider">
+
+                <footer class="copyright-socials">
+                    <p>&copy; Henry Lee 2024</p>
+                    <div class="socials">
+                        <a href="https://github.com/hlee100" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+                        <a href="https://www.instagram.com/henrym.lee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="https://twitter.com/Hypers100" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                        <a href="https://www.linkedin.com/in/hlee100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+                    </div>
                 </footer>
             </div>
         </section>
-    </div>
+    </main>
 
-    <script src="navbar.js"></script>
+    <!-- Shared Lightbox Modal -->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" aria-label="Close preview">&times;</button>
+            <img id="modal-img" alt="">
+            <p id="modal-caption" class="modal-caption"></p>
+        </div>
+    </div>
 </body>
 </html>

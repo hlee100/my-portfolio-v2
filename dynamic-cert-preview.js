@@ -1,101 +1,78 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // Select all certificate image containers and modal elements
-    const certImages = document.querySelectorAll('.cert-image');
-    const modal = document.createElement('div');
-    modal.style.position = 'fixed';
-    modal.style.top = 0;
-    modal.style.left = 0;
-    modal.style.width = '100%';
-    modal.style.height = '100%';
-    modal.style.background = 'rgba(0, 0, 0, 0.8)';
-    modal.style.display = 'none'; // Initially hidden
-    modal.style.alignItems = 'center';
-    modal.style.justifyContent = 'center';
-    modal.style.zIndex = 1000;
-    
-    const img = document.createElement('img');
-    img.style.maxWidth = '80%';
-    img.style.maxHeight = '80%';
-    img.style.borderRadius = '8px';
-    modal.appendChild(img);
-    
-    document.body.appendChild(modal);
+document.addEventListener("DOMContentLoaded", () => {
+    const triggers = document.querySelectorAll("[data-modal-trigger]");
+    const modal = document.getElementById("modal");
 
-    let isModalOpen = false; // Track if the modal is open
+    if (!triggers.length || !modal) return;
 
-    // Handle image clicks to open modal
-    certImages.forEach(imageContainer => {
-        imageContainer.addEventListener('click', (e) => {
-            // Prevent any default behavior
-            e.preventDefault();
+    const modalImg = document.getElementById("modal-img");
+    const modalCaption = document.getElementById("modal-caption");
+    const closeBtn = modal.querySelector(".modal-close");
+    let lastFocusedElement = null;
 
-            // Get the image source from the clicked container
-            const imageSrc = imageContainer.querySelector('img').src;
-            img.src = imageSrc; // Set the modal image source
-    
-            // Show the modal with animation if it's not already open
-            if (!isModalOpen) {
-                modal.style.display = 'flex';
-                modal.classList.remove('fade-out'); // Remove any previous fade-out class
-                modal.classList.add('fade-in'); // Add fade-in animation
-                isModalOpen = true; // Set modal as open
+    function openModal(src, alt, caption) {
+        lastFocusedElement = document.activeElement;
+        modalImg.src = src;
+        modalImg.alt = alt || caption || "Preview image";
+        if (modalCaption) {
+            modalCaption.textContent = caption || "";
+        }
+
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        requestAnimationFrame(() => {
+            modal.classList.add("active");
+            if (closeBtn) closeBtn.focus();
+        });
+    }
+
+    function closeModal() {
+        if (!modal.classList.contains("open")) return;
+
+        modal.classList.remove("active");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+
+        setTimeout(() => {
+            if (!modal.classList.contains("active")) {
+                modal.classList.remove("open");
+                modalImg.removeAttribute("src");
+                if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+                    lastFocusedElement.focus();
+                }
             }
+        }, 240);
+    }
+
+    triggers.forEach((trigger) => {
+        trigger.addEventListener("click", (event) => {
+            event.preventDefault();
+            const img = trigger.querySelector("img");
+            if (!img || !img.getAttribute("src")) return;
+
+            const caption =
+                trigger.getAttribute("data-caption") ||
+                trigger.querySelector(".cert-meta h3")?.textContent ||
+                img.alt;
+
+            openModal(img.src, img.alt, caption);
         });
     });
 
-    // Function to close the modal
-    const closeModal = () => {
-        modal.classList.remove('fade-in'); // Remove fade-in class
-        modal.classList.add('fade-out'); // Add fade-out animation
-        
-        // Wait for the fade-out animation to finish before hiding the modal
-        modal.addEventListener('animationend', () => {
-            modal.style.display = 'none'; // Hide modal after animation
-            isModalOpen = false; // Set modal as closed
-        }, { once: true }); // Ensure the event listener is run only once
-    };
+    if (closeBtn) {
+        closeBtn.addEventListener("click", closeModal);
+    }
 
-    // Close modal on click anywhere (background or image)
-    modal.addEventListener('click', (e) => {
-        // Only close the modal if it's open and clicked on the background (not the image)
-        if (e.target === modal && isModalOpen) {
+    modal.addEventListener("click", (event) => {
+        if (event.target === modal) {
             closeModal();
         }
     });
 
-    // Prevent closing the modal when clicking the image itself
-    img.addEventListener('click', (e) => {
-        e.stopPropagation(); // Prevent triggering the modal click event
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            closeModal();
+        }
     });
-
-    // Optional fade-in and fade-out animation styles
-    const style = document.createElement('style');
-    style.innerHTML = `
-    @keyframes fade-in {
-        from {
-            opacity: 0;
-        }
-        to {
-            opacity: 1;
-        }
-    }
-
-    @keyframes fade-out {
-        from {
-            opacity: 1;
-        }
-        to {
-            opacity: 0;
-        }
-    }
-
-    .fade-in {
-        animation: fade-in 0.3s ease-out;
-    }
-
-    .fade-out {
-        animation: fade-out 0.3s ease-out;
-    }
-    `;
-    document.head.appendChild(style);
 });

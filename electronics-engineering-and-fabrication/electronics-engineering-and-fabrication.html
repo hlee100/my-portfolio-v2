@@ -3,74 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="stylesheet" href="electronics-engineering-and-fabrication.css">
-    <link rel="stylesheet" href="navbar.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../subpage.css">
+    <link rel="stylesheet" href="../navbar.css">
+    <script src="../navbar.js" defer></script>
     <script async src="https://kit.fontawesome.com/b25a2744d8.js" crossorigin="anonymous"></script>
     <title>Electronics Engineering and Fabrication</title>
 </head>
 <body>
-    <!-- Navbar Trigger -->
-    <div class="menu-container" onclick="toggleMenu()">
+    <a href="../index.html#page-three" class="back-home-btn" aria-label="Back to Portfolio">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Back to Portfolio</span>
+    </a>
+
+    <button type="button" class="menu-container" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navBox">
         <div class="hamburger-menu" id="hamburgerMenu">
-            <div class="line top"></div>
-            <div class="line middle"></div>
-            <div class="line bottom"></div>
+            <span class="line top"></span>
+            <span class="line middle"></span>
+            <span class="line bottom"></span>
         </div>
-    </div>
-    
-    <!-- Navbar Content -->
+    </button>
+
     <div class="nav-box" id="navBox">
         <ul>
-            <li><a href="https://henrymlee.com/">Home</a></li>
-            <li><a href="my-resume/my-resume.pdf" target="_blank">My Résumé</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#page-three">Portfolio Demonstration</a></li>
+            <li><a href="../index.html#page-four">Certificates</a></li>
+            <li><a href="../index.html#page-five">My Work</a></li>
+            <li><a href="../my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer">My Résumé</a></li>
         </ul>
         <div class="contact-info-menu">
-            <p>SAY HELLO</p>
-            <p><a href="mailto: henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
-    
+            <p class="menu-eyebrow">Say Hello</p>
+            <p><a href="mailto:henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
+
             <div class="social-links">
-                <a href="https://github.com/hlee100" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-                <a href="https://www.instagram.com/henrym.lee/" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
-                <a href="https://twitter.com/Hypers100" target="_blank"><i class="fa-brands fa-twitter fa-xl"></i></a>
-                <a href="https://www.linkedin.com/in/hlee100/" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+                <a href="https://github.com/hlee100" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+                <a href="https://www.instagram.com/henrym.lee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://twitter.com/Hypers100" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                <a href="https://www.linkedin.com/in/hlee100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
             </div>
         </div>
     </div>
 
-    <div class="container">
-        <section class="one">
-            <h1>Network and Infrastructure Services</h1>
-        </section>
-        <section class="two">
-            <h1>Gallery</h1>
-            <h1></h1>
+    <header class="subpage-hero">
+        <div class="subpage-hero-inner">
+            <span class="eyebrow-pill">Portfolio Demonstration</span>
+            <h1>Electronics Engineering and Fabrication</h1>
+            <p class="subpage-lead">Electronics circuits, hardware prototyping, and fabrication lab work.</p>
+        </div>
+    </header>
 
-            <p></p>
+    <main class="subpage-main">
+        <div class="subpage-content">
+            <section class="gallery-section empty-state-card">
+                <div class="empty-state-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h2>Gallery Coming Soon</h2>
+                <p>Photos and project write-ups for Electronics Engineering and Fabrication are currently being organized and will be added here soon.</p>
+                <a href="../index.html#page-three" class="return-btn">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Return to Portfolio</span>
+                </a>
+            </section>
+        </div>
 
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
+        <footer class="subpage-footer">
+            <span>&copy; Henry Lee 2024</span>
+            <div class="subpage-footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../network-and-infrastructure-services/network-and-infrastructure-services.html">Network &amp; Infrastructure</a>
+                <a href="../computer-science/computer-science.html">Computer Science</a>
+                <a href="../senior-project/senior-project.html">Senior Project</a>
             </div>
-        </section>
-    </div>
-
-    <script src="navbar.js"></script>
+        </footer>
+    </main>
 </body>
 </html>

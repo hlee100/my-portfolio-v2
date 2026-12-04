@@ -3,82 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="stylesheet" href="senior-project.css">
-    <link rel="stylesheet" href="navbar.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../subpage.css">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../modal-image.css">
+    <script src="../navbar.js" defer></script>
+    <script src="../dynamic-cert-preview.js" defer></script>
+    <script src="../click-scroll.js" defer></script>
     <script async src="https://kit.fontawesome.com/b25a2744d8.js" crossorigin="anonymous"></script>
     <title>Senior Project</title>
 </head>
 <body>
-    <!-- Navbar Trigger -->
-    <div class="menu-container" onclick="toggleMenu()">
+    <a href="../index.html#page-three" class="back-home-btn" aria-label="Back to Portfolio">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Back to Portfolio</span>
+    </a>
+
+    <button type="button" class="menu-container" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navBox">
         <div class="hamburger-menu" id="hamburgerMenu">
-            <div class="line top"></div>
-            <div class="line middle"></div>
-            <div class="line bottom"></div>
+            <span class="line top"></span>
+            <span class="line middle"></span>
+            <span class="line bottom"></span>
         </div>
-    </div>
-    
-    <!-- Navbar Content -->
+    </button>
+
     <div class="nav-box" id="navBox">
         <ul>
-            <li><a href="https://henrymlee.com/">Home</a></li>
-            <li><a href="my-resume/my-resume.pdf" target="_blank">My Résumé</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#page-three">Portfolio Demonstration</a></li>
+            <li><a href="../index.html#page-four">Certificates</a></li>
+            <li><a href="../index.html#page-five">My Work</a></li>
+            <li><a href="../my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer">My Résumé</a></li>
         </ul>
         <div class="contact-info-menu">
-            <p>SAY HELLO</p>
-            <p><a href="mailto: henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
-    
+            <p class="menu-eyebrow">Say Hello</p>
+            <p><a href="mailto:henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
+
             <div class="social-links">
-                <a href="https://github.com/hlee100" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-                <a href="https://www.instagram.com/henrym.lee/" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
-                <a href="https://twitter.com/Hypers100" target="_blank"><i class="fa-brands fa-twitter fa-xl"></i></a>
-                <a href="https://www.linkedin.com/in/hlee100/" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+                <a href="https://github.com/hlee100" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+                <a href="https://www.instagram.com/henrym.lee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://twitter.com/Hypers100" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                <a href="https://www.linkedin.com/in/hlee100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
             </div>
         </div>
     </div>
 
-    <div class="container">
-        <section class="one">
+    <header class="subpage-hero">
+        <div class="subpage-hero-inner">
+            <span class="eyebrow-pill">Capstone Demonstration</span>
             <h1>Senior Project</h1>
-        </section>
-        <section class="two">
-            <h1>Gallery</h1>
-            <h1>Video Object Detection</h1>
+            <p class="subpage-lead">AI computer-vision object detection classifying cars and semi-trucks in recorded video and live webcam streams.</p>
+            <nav class="section-jump-pills" aria-label="Page topics">
+                <a href="#video-detection" class="jump-pill">Video Object Detection</a>
+                <a href="#webcam-detection" class="jump-pill">Webcam Object Detection</a>
+            </nav>
+        </div>
+    </header>
 
-            <p>For my Senior Project I created an AI object detection model that is trained off of videos of moving cars to where the AI can identify which type of vehicle it is and if its a car or semi-truck.</p>
+    <main class="subpage-main">
+        <div class="subpage-content">
+            <section class="gallery-section" id="video-detection">
+                <div class="gallery-section-header">
+                    <h2>Video Object Detection</h2>
+                    <span class="item-count">3 Demos</span>
+                </div>
+                <p class="gallery-description">
+                    For my Senior Project, I created an AI object detection model trained on video footage of moving traffic so the model can identify each vehicle and classify whether it is a car or a semi-truck.
+                </p>
+                <div class="photo-grid photo-grid--featured">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Video Object Detection — Training &amp; Code Setup">
+                        <img src="senior-project-images/img1.jpg" alt="Senior project video detection setup 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Video Object Detection — Model Output Frame">
+                        <img src="senior-project-images/img2.jpg" alt="Senior project video detection setup 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Video Object Detection — Live Traffic Inference GIF">
+                        <img src="senior-project-images/ai_vid_1.gif" alt="AI vehicle detection on highway video" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                </div>
+            </section>
 
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="senior-project-images/img1.jpg" alt="">
+            <section class="gallery-section" id="webcam-detection">
+                <div class="gallery-section-header">
+                    <h2>Webcam Object Detection</h2>
+                    <span class="item-count">2 Demos</span>
                 </div>
-                <div class="photo-image">
-                    <img src="senior-project-images/img2.jpg" alt="">
+                <p class="gallery-description">
+                    Real-time object detection running directly against a live webcam input stream.
+                </p>
+                <div class="photo-grid photo-grid--featured">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Webcam Object Detection — Code Configuration">
+                        <img src="senior-project-images/img4.jpg" alt="Webcam object detection code setup" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Webcam Object Detection — Live Stream Demo">
+                        <img src="senior-project-images/ai_vid_2.gif" alt="Live webcam AI object detection demo" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
                 </div>
-                <div class="photo-image">
-                    <img src="senior-project-images/ai_vid_1.gif" alt="">
-                </div>
+            </section>
+        </div>
+
+        <footer class="subpage-footer">
+            <span>&copy; Henry Lee 2024</span>
+            <div class="subpage-footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../network-and-infrastructure-services/network-and-infrastructure-services.html">Network &amp; Infrastructure</a>
+                <a href="../computer-science/computer-science.html">Computer Science</a>
+                <a href="../audio-visual-technologies/audio-visual-technologies.html">Audio Visual</a>
             </div>
+        </footer>
+    </main>
 
-            <h1>Webcam Object Detection</h1>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="senior-project-images/img4.jpg" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="senior-project-images/ai_vid_2.gif" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-        </section>
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" aria-label="Close preview">&times;</button>
+            <img id="modal-img" alt="">
+            <p id="modal-caption" class="modal-caption"></p>
+        </div>
     </div>
-
-    <script src="navbar.js"></script>
 </body>
 </html>

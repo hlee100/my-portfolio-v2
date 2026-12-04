@@ -3,267 +3,326 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="stylesheet" href="network-and-infrastructure-services.css">
-    <link rel="stylesheet" href="navbar.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../subpage.css">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../modal-image.css">
+    <script src="../navbar.js" defer></script>
+    <script src="../dynamic-cert-preview.js" defer></script>
+    <script src="../click-scroll.js" defer></script>
     <script async src="https://kit.fontawesome.com/b25a2744d8.js" crossorigin="anonymous"></script>
     <title>Network and Infrastructure Services</title>
 </head>
 <body>
-    <!-- Navbar Trigger -->
-    <div class="menu-container" onclick="toggleMenu()">
+    <a href="../index.html#page-three" class="back-home-btn" aria-label="Back to Portfolio">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Back to Portfolio</span>
+    </a>
+
+    <button type="button" class="menu-container" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navBox">
         <div class="hamburger-menu" id="hamburgerMenu">
-            <div class="line top"></div>
-            <div class="line middle"></div>
-            <div class="line bottom"></div>
+            <span class="line top"></span>
+            <span class="line middle"></span>
+            <span class="line bottom"></span>
         </div>
-    </div>
-    
-    <!-- Navbar Content -->
+    </button>
+
     <div class="nav-box" id="navBox">
         <ul>
-            <li><a href="https://henrymlee.com/">Home</a></li>
-            <li><a href="my-resume/my-resume.pdf" target="_blank">My Résumé</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#page-three">Portfolio Demonstration</a></li>
+            <li><a href="../index.html#page-four">Certificates</a></li>
+            <li><a href="../index.html#page-five">My Work</a></li>
+            <li><a href="../my-resume/my-resume.pdf" target="_blank" rel="noopener noreferrer">My Résumé</a></li>
         </ul>
         <div class="contact-info-menu">
-            <p>SAY HELLO</p>
-            <p><a href="mailto: henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
-    
+            <p class="menu-eyebrow">Say Hello</p>
+            <p><a href="mailto:henrylee1606@gmail.com">henrylee1606@gmail.com</a></p>
+
             <div class="social-links">
-                <a href="https://github.com/hlee100" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-                <a href="https://www.instagram.com/henrym.lee/" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
-                <a href="https://twitter.com/Hypers100" target="_blank"><i class="fa-brands fa-twitter fa-xl"></i></a>
-                <a href="https://www.linkedin.com/in/hlee100/" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+                <a href="https://github.com/hlee100" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+                <a href="https://www.instagram.com/henrym.lee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://twitter.com/Hypers100" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                <a href="https://www.linkedin.com/in/hlee100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
             </div>
         </div>
     </div>
 
-    <div class="container">
-        <section class="one">
+    <header class="subpage-hero">
+        <div class="subpage-hero-inner">
+            <span class="eyebrow-pill">Portfolio Demonstration</span>
             <h1>Network and Infrastructure Services</h1>
-        </section>
-        <section class="two">
-            <h1>Gallery</h1>
-            <h1>Hardware / Physical</h1>
+            <p class="subpage-lead">Hands-on hardware repair, operating system deployment, server administration, virtualization, and security labs.</p>
+            <nav class="section-jump-pills" aria-label="Page topics">
+                <a href="#hardware" class="jump-pill">Hardware / Physical</a>
+                <a href="#os-management" class="jump-pill">OS Management</a>
+                <a href="#server-admin" class="jump-pill">Server Administration</a>
+                <a href="#legacy-systems" class="jump-pill">Legacy Systems</a>
+                <a href="#virtualization" class="jump-pill">Virtualization</a>
+                <a href="#it-support" class="jump-pill">IT Support</a>
+                <a href="#it-security" class="jump-pill">IT Security</a>
+            </nav>
+        </div>
+    </header>
 
-            <p>During my freshmen year at Vinal I was mostly learning the in and outs of a computer and how it worked, stripping the pieces all the way down to the hardware. I would pray things like desktops or laptops open and would examine them and would try to learn and understand how they worked and why they worked.</p>
+    <main class="subpage-main">
+        <div class="subpage-content">
+            <section class="gallery-section" id="hardware">
+                <div class="gallery-section-header">
+                    <h2>Hardware / Physical</h2>
+                    <span class="item-count">12 Photos</span>
+                </div>
+                <p class="gallery-description">
+                    During my freshman year at Vinal, I focused on learning the ins and outs of computer hardware by stripping desktops and laptops down to individual components to examine how and why each part works.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 1">
+                        <img src="network-and-infrastructure-services-images/img1.jpg" alt="Hardware teardown photo 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 2">
+                        <img src="network-and-infrastructure-services-images/img2.jpg" alt="Hardware teardown photo 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 3">
+                        <img src="network-and-infrastructure-services-images/img3.jpg" alt="Hardware teardown photo 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 4">
+                        <img src="network-and-infrastructure-services-images/img4.jpg" alt="Hardware teardown photo 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 5">
+                        <img src="network-and-infrastructure-services-images/img6.jpg" alt="Hardware teardown photo 5" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 6">
+                        <img src="network-and-infrastructure-services-images/img7.jpg" alt="Hardware teardown photo 6" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 7">
+                        <img src="network-and-infrastructure-services-images/img8.jpg" alt="Hardware teardown photo 7" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 8">
+                        <img src="network-and-infrastructure-services-images/img17.jpg" alt="Hardware teardown photo 8" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 9">
+                        <img src="network-and-infrastructure-services-images/img18.jpg" alt="Hardware teardown photo 9" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 10">
+                        <img src="network-and-infrastructure-services-images/img19.jpg" alt="Hardware teardown photo 10" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 11">
+                        <img src="network-and-infrastructure-services-images/img20.jpg" alt="Hardware teardown photo 11" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Hardware / Physical — Lab Photo 12">
+                        <img src="network-and-infrastructure-services-images/img21.jpg" alt="Hardware teardown photo 12" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                </div>
+            </section>
 
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img1.jpg" alt="img1">
+            <section class="gallery-section" id="os-management">
+                <div class="gallery-section-header">
+                    <h2>OS Management</h2>
+                    <span class="item-count">4 Photos</span>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img2.jpg" alt="img2">
+                <p class="gallery-description">
+                    In OS Management, I learned how to reformat PCs, install Windows 10 from scratch, and configure fresh desktop environments ready for daily use.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="OS Management — Windows 10 Setup 1">
+                        <img src="network-and-infrastructure-services-images/img11.jpg" alt="OS installation step 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="OS Management — Windows 10 Setup 2">
+                        <img src="network-and-infrastructure-services-images/img12.jpg" alt="OS installation step 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="OS Management — Windows 10 Setup 3">
+                        <img src="network-and-infrastructure-services-images/img13.jpg" alt="OS installation step 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="OS Management — Windows 10 Setup 4">
+                        <img src="network-and-infrastructure-services-images/img5.jpg" alt="OS installation step 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img3.jpg" alt="img3">
+            </section>
+
+            <section class="gallery-section" id="server-admin">
+                <div class="gallery-section-header">
+                    <h2>Server Administration</h2>
+                    <span class="item-count">3 Photos</span>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img4.jpg" alt="img4">
+                <p class="gallery-description">
+                    In Server Administration, I configured a local network connecting two PCs—one acting as a Windows 10 Server host and the second as a Windows 10 client machine.
+                </p>
+                <div class="photo-grid photo-grid--wide">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Server Administration — Lab Setup 1">
+                        <img src="network-and-infrastructure-services-images/img22.jpg" alt="Server administration lab 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Server Administration — Lab Setup 2">
+                        <img src="network-and-infrastructure-services-images/img23.jpg" alt="Server administration lab 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Server Administration — Lab Setup 3">
+                        <img src="network-and-infrastructure-services-images/img24.jpg" alt="Server administration lab 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img6.jpg" alt="img6">
+            </section>
+
+            <section class="gallery-section" id="legacy-systems">
+                <div class="gallery-section-header">
+                    <h2>Legacy Systems / Projects</h2>
+                    <span class="item-count">4 Photos</span>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img7.jpg" alt="img7">
+                <p class="gallery-description">
+                    In Legacy Systems, I worked with older operating systems and studied how earlier user interfaces operated compared to modern desktop environments.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Legacy Systems — Photo 1">
+                        <img src="network-and-infrastructure-services-images/img39.jpg" alt="Legacy operating system lab 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Legacy Systems — Photo 2">
+                        <img src="network-and-infrastructure-services-images/img40.jpg" alt="Legacy operating system lab 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Legacy Systems — Photo 3">
+                        <img src="network-and-infrastructure-services-images/img41.jpg" alt="Legacy operating system lab 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Legacy Systems — Photo 4">
+                        <img src="network-and-infrastructure-services-images/img42.jpg" alt="Legacy operating system lab 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
                 </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img8.jpg" alt="img8">
+            </section>
+
+            <section class="gallery-section" id="virtualization">
+                <div class="gallery-section-header">
+                    <h2>Virtualization</h2>
+                    <span class="item-count">4 Photos</span>
                 </div>
+                <p class="gallery-description">
+                    With Virtualization, I learned how to configure and run Virtual Machines (VMs) on a local desktop, testing and exploring multiple operating systems side by side.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Virtualization — VM Setup 1">
+                        <img src="network-and-infrastructure-services-images/img32.jpg" alt="Virtualization screenshot 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Virtualization — VM Setup 2">
+                        <img src="network-and-infrastructure-services-images/img33.jpg" alt="Virtualization screenshot 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Virtualization — VM Setup 3">
+                        <img src="network-and-infrastructure-services-images/img34.jpg" alt="Virtualization screenshot 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="Virtualization — VM Setup 4">
+                        <img src="network-and-infrastructure-services-images/img31.jpg" alt="Virtualization screenshot 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="gallery-section" id="it-support">
+                <div class="gallery-section-header">
+                    <h2>IT Support / Helpdesk</h2>
+                    <span class="item-count">4 Photos</span>
+                </div>
+                <p class="gallery-description">
+                    With IT Support, I assisted teachers and faculty across the school—troubleshooting server rack hardware and repairing or managing user laptops.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Support — Server &amp; Laptop Work 1">
+                        <img src="network-and-infrastructure-services-images/img35.jpg" alt="IT support lab 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Support — Server &amp; Laptop Work 2">
+                        <img src="network-and-infrastructure-services-images/img36.jpg" alt="IT support lab 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Support — Server &amp; Laptop Work 3">
+                        <img src="network-and-infrastructure-services-images/img37.jpg" alt="IT support lab 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Support — Server &amp; Laptop Work 4">
+                        <img src="network-and-infrastructure-services-images/img38.jpg" alt="IT support lab 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="gallery-section" id="it-security">
+                <div class="gallery-section-header">
+                    <h2>IT Security</h2>
+                    <span class="item-count">6 Photos</span>
+                </div>
+                <p class="gallery-description">
+                    In IT Security, I used Kali Linux to inspect IP addresses and scan target devices on controlled lab networks with Wireshark, Metasploit, and Nmap.
+                </p>
+                <div class="photo-grid">
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 1">
+                        <img src="network-and-infrastructure-services-images/img43.jpg" alt="IT security lab 1" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 2">
+                        <img src="network-and-infrastructure-services-images/img44.jpg" alt="IT security lab 2" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 3">
+                        <img src="network-and-infrastructure-services-images/img45.jpg" alt="IT security lab 3" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 4">
+                        <img src="network-and-infrastructure-services-images/img46.jpg" alt="IT security lab 4" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 5">
+                        <img src="network-and-infrastructure-services-images/img47.jpg" alt="IT security lab 5" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                    <button type="button" class="photo-card" data-modal-trigger data-caption="IT Security — Kali Linux Lab 6">
+                        <img src="network-and-infrastructure-services-images/img48.jpg" alt="IT security lab 6" loading="lazy">
+                        <span class="photo-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <footer class="subpage-footer">
+            <span>&copy; Henry Lee 2024</span>
+            <div class="subpage-footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../computer-science/computer-science.html">Computer Science</a>
+                <a href="../audio-visual-technologies/audio-visual-technologies.html">Audio Visual</a>
+                <a href="../senior-project/senior-project.html">Senior Project</a>
             </div>
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img17.jpg" alt="img17">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img18.jpg" alt="img18">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img19.jpg" alt="img19">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img20.jpg" alt="img20">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img21.jpg" alt="img21">
-                </div>
-            </div>
+        </footer>
+    </main>
 
-            <h1>OS Management</h1>
-
-            <p>Here in OS Managment is where I started too learn how to reformat a PC and how to setup one to get it up and running on a desktop. The images below are showing you of me installing Windows 10 and setting it up.</p>
-
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img11.jpg" alt="img11">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img12.jpg" alt="img12">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img13.jpg" alt="img13">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img5.jpg" alt="img5">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-
-            <h1>Server Administration</h1>
-
-            <p>In Server Administration I learned how to setup a local network via two PCs where one the Server PC running Windows 10 Server and the other PC the client running normal Windows 10.</p>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img22.jpg" alt="img22">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img23.jpg" alt="img23">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img24.jpg" alt="img24">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div> 
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-
-            <h1>Legacy Systems/Projects</h1>
-
-            <p>In Legacy system I worked with older OS's and studiided how their old UI worked compared to the modern ones</p>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img39.jpg" alt="img39">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img40.jpg" alt="img40">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img41.jpg" alt="img41">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img42.jpg" alt="img42">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-
-            <h1>Virtualization</h1>
-
-            <p>With Virtualization I learned how to setup and run a VM or Virtual Machine on my local desktop. I install a couple of OS to try out and have fun with.</p>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img32.jpg" alt="img32">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img33.jpg" alt="img33">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img34.jpg" alt="img34">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img31.jpg" alt="img31">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-
-            <h1>IT Support / Helpdesk</h1>
-
-            <p>With IT Support I mainly just helped around the school resolving technical issues for teachers and faculty. The images below are me troublshooting some server stuff inside of the server and also mangaing someones laptop.</p>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img35.jpg" alt="img35">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img36.jpg" alt="img36">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img37.jpg" alt="img37">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img38.jpg" alt="img38">
-                </div>
-                <div class="photo-image">
-                    <img src="" alt="">
-                </div>
-            </div>
-
-            <h1>IT Security</h1>
-
-            <p>In IT Security I used Kali Linux to scan for IP Address and to target devices. Some of the programs that I used was Wireshark, Metasploit, and Nmap to check the network and scan it.</p>
-
-            <div class="photo-gallery-row">
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img43.jpg" alt="img43">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img44.jpg" alt="img44">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img45.jpg" alt="img45">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img46.jpg" alt="img46">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img47.jpg" alt="img47">
-                </div>
-                <div class="photo-image">
-                    <img src="network-and-infrastructure-services-images\img48.jpg" alt="img48">
-                </div>
-            </div>
-        </section>
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" aria-label="Close preview">&times;</button>
+            <img id="modal-img" alt="">
+            <p id="modal-caption" class="modal-caption"></p>
+        </div>
     </div>
-
-    <script src="navbar.js"></script>
 </body>
 </html>

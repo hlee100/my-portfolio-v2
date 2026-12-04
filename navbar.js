@@ -1,32 +1,46 @@
-function toggleMenu() {
-    const navBox = document.getElementById("navBox");
-    const hamburgerMenu = document.getElementById("hamburgerMenu");
-
-    // Toggle the menu visibility
-    navBox.classList.toggle("active");
-    hamburgerMenu.classList.toggle("active");
-
-    // Add/remove event listener for clicking outside
-    if (navBox.classList.contains("active")) {
-        document.addEventListener("click", closeOnClickOutside);
-    } else {
-        document.removeEventListener("click", closeOnClickOutside);
-    }
-}
-
-function closeOnClickOutside(event) {
+document.addEventListener("DOMContentLoaded", () => {
     const navBox = document.getElementById("navBox");
     const menuContainer = document.querySelector(".menu-container");
+    const hamburgerMenu = document.getElementById("hamburgerMenu");
 
-    // Check if the click was outside the navBox or the hamburger menu
-    if (!navBox.contains(event.target) && !menuContainer.contains(event.target)) {
-        // Add delay before removing the active class
-        navBox.classList.remove("active");
-        hamburgerMenu.classList.remove("active");
+    if (!navBox || !menuContainer || !hamburgerMenu) return;
 
-        // Wait for the opacity transition to complete
-        setTimeout(() => {
-            document.removeEventListener("click", closeOnClickOutside);
-        }, 400); // Match the duration of the transition (400ms)
+    function setMenuOpen(isOpen) {
+        navBox.classList.toggle("active", isOpen);
+        hamburgerMenu.classList.toggle("active", isOpen);
+        menuContainer.classList.toggle("active", isOpen);
+        menuContainer.setAttribute("aria-expanded", String(isOpen));
     }
-}
+
+    function toggleMenu(event) {
+        if (event) event.stopPropagation();
+        setMenuOpen(!navBox.classList.contains("active"));
+    }
+
+    window.toggleMenu = toggleMenu;
+
+    menuContainer.addEventListener("click", toggleMenu);
+
+    navBox.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            setMenuOpen(false);
+        });
+    });
+
+    document.addEventListener("click", (event) => {
+        if (
+            navBox.classList.contains("active") &&
+            !navBox.contains(event.target) &&
+            !menuContainer.contains(event.target)
+        ) {
+            setMenuOpen(false);
+        }
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && navBox.classList.contains("active")) {
+            setMenuOpen(false);
+            menuContainer.focus();
+        }
+    });
+});
