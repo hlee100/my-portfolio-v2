@@ -107,8 +107,6 @@ my-portfolio-v2/
 - **Email**: [henrylee1606@gmail.com](mailto:henrylee1606@gmail.com)
 - **GitHub**: [@hlee100](https://github.com/hlee100)
 - **LinkedIn**: [linkedin.com/in/hlee100](https://www.linkedin.com/in/hlee100/)
-- **Twitter**: [@Hypers100](https://twitter.com/Hypers100)
-- **Instagram**: [@henrym.lee](https://www.instagram.com/henrym.lee/)
 
 ## License
 
